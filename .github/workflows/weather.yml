@@ -2,7 +2,7 @@ name: Update snow forecast
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 23 * * *' # 07:15 Beijing time; GitHub schedule may be delayed
+    - cron: '0 * * * *'
 permissions:
   contents: write
 jobs:
