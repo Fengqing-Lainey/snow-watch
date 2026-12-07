@@ -1,4 +1,3 @@
-.github/workflows/weather.yml
 name: Update snow forecast
 on:
   workflow_dispatch:
