@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-12-07T23:54+08:00",
+  "updated_at": "2026-12-08T00:52+08:00",
   "locations": [
     {
       "name": "龙王山",
       "model_elevation_m": 1587.0,
       "days": [
-        {
-          "date": "2026-12-07",
-          "snow_cm": 0.0,
-          "max_snow_depth_cm": 0.0,
-          "min_temp_c": 2.1
-        },
         {
           "date": "2026-12-08",
           "snow_cm": 0.0,
@@ -34,6 +28,12 @@
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
           "min_temp_c": -7.1
+        },
+        {
+          "date": "2026-12-12",
+          "snow_cm": 0.0,
+          "max_snow_depth_cm": 0.0,
+          "min_temp_c": -3.3
         }
       ]
     },
@@ -41,12 +41,6 @@
       "name": "莫干山",
       "model_elevation_m": 700.0,
       "days": [
-        {
-          "date": "2026-12-07",
-          "snow_cm": 0.0,
-          "max_snow_depth_cm": 0.0,
-          "min_temp_c": 7.3
-        },
         {
           "date": "2026-12-08",
           "snow_cm": 0.0,
@@ -70,6 +64,12 @@
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
           "min_temp_c": -1.3
+        },
+        {
+          "date": "2026-12-12",
+          "snow_cm": 0.0,
+          "max_snow_depth_cm": 0.0,
+          "min_temp_c": 0.8
         }
       ]
     }
