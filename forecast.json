@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:54+08:00",
+  "updated_at": "2026-12-13T07:52+08:00",
   "locations": [
     {
       "name": "龙王山",
@@ -87,7 +87,7 @@
           "date": "2026-12-14",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 70.0,
-          "min_temp_c": -21.8
+          "min_temp_c": -21.7
         },
         {
           "date": "2026-12-15",
