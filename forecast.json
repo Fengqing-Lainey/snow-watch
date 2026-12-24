@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:40+08:00",
+  "updated_at": "2026-12-24T13:39+08:00",
   "locations": [
     {
       "name": "龙王山",
@@ -79,13 +79,13 @@
       "days": [
         {
           "date": "2026-12-24",
-          "snow_cm": 0.0,
+          "snow_cm": 0.1,
           "max_snow_depth_cm": 76.0,
           "min_temp_c": -20.6
         },
         {
           "date": "2026-12-25",
-          "snow_cm": 0.5,
+          "snow_cm": 0.1,
           "max_snow_depth_cm": 77.0,
           "min_temp_c": -31.2
         },
@@ -93,13 +93,13 @@
           "date": "2026-12-26",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 76.0,
-          "min_temp_c": -31.3
+          "min_temp_c": -31.0
         },
         {
           "date": "2026-12-27",
           "snow_cm": 1.5,
           "max_snow_depth_cm": 78.0,
-          "min_temp_c": -31.3
+          "min_temp_c": -30.6
         },
         {
           "date": "2026-12-28",
