@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:28+08:00",
+  "updated_at": "2026-12-25T20:29+08:00",
   "locations": [
     {
       "name": "龙王山",
@@ -9,19 +9,19 @@
           "date": "2026-12-25",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 5.0,
-          "min_temp_c": -11.3
+          "min_temp_c": -11.4
         },
         {
           "date": "2026-12-26",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 4.0,
-          "min_temp_c": -14.7
+          "min_temp_c": -14.4
         },
         {
           "date": "2026-12-27",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 4.0,
-          "min_temp_c": -14.2
+          "min_temp_c": -14.1
         },
         {
           "date": "2026-12-28",
@@ -33,7 +33,7 @@
           "date": "2026-12-29",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 3.0,
-          "min_temp_c": -5.5
+          "min_temp_c": -4.4
         }
       ]
     },
@@ -45,13 +45,13 @@
           "date": "2026-12-25",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -3.5
+          "min_temp_c": -3.7
         },
         {
           "date": "2026-12-26",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -9.3
+          "min_temp_c": -9.1
         },
         {
           "date": "2026-12-27",
@@ -63,13 +63,13 @@
           "date": "2026-12-28",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -4.7
+          "min_temp_c": -4.5
         },
         {
           "date": "2026-12-29",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -1.3
+          "min_temp_c": -1.5
         }
       ]
     },
@@ -97,15 +97,15 @@
         },
         {
           "date": "2026-12-28",
-          "snow_cm": 0.9,
+          "snow_cm": 0.8,
           "max_snow_depth_cm": 81.0,
-          "min_temp_c": -25.2
+          "min_temp_c": -25.3
         },
         {
           "date": "2026-12-29",
-          "snow_cm": 0.0,
+          "snow_cm": 0.1,
           "max_snow_depth_cm": 81.0,
-          "min_temp_c": -25.7
+          "min_temp_c": -25.8
         }
       ]
     },
@@ -117,19 +117,19 @@
           "date": "2026-12-25",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 3.0,
-          "min_temp_c": -12.5
+          "min_temp_c": -12.4
         },
         {
           "date": "2026-12-26",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 2.0,
-          "min_temp_c": -16.8
+          "min_temp_c": -16.7
         },
         {
           "date": "2026-12-27",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 2.0,
-          "min_temp_c": -17.1
+          "min_temp_c": -17.4
         },
         {
           "date": "2026-12-28",
@@ -141,7 +141,7 @@
           "date": "2026-12-29",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 1.0,
-          "min_temp_c": -5.1
+          "min_temp_c": -5.2
         }
       ]
     },
@@ -153,31 +153,31 @@
           "date": "2026-12-25",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -6.1
+          "min_temp_c": -5.9
         },
         {
           "date": "2026-12-26",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -10.0
+          "min_temp_c": -9.7
         },
         {
           "date": "2026-12-27",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -9.7
+          "min_temp_c": -9.9
         },
         {
           "date": "2026-12-28",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -6.4
+          "min_temp_c": -6.1
         },
         {
           "date": "2026-12-29",
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
-          "min_temp_c": -1.3
+          "min_temp_c": -1.0
         }
       ]
     }
