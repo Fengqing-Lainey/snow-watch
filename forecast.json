@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-12-31T23:36+08:00",
+  "updated_at": "2027-01-01T00:37+08:00",
   "locations": [
     {
       "name": "龙王山",
       "model_elevation_m": 1587.0,
       "days": [
-        {
-          "date": "2026-12-31",
-          "snow_cm": 0.9,
-          "max_snow_depth_cm": 1.0,
-          "min_temp_c": -6.6
-        },
         {
           "date": "2027-01-01",
           "snow_cm": 0.4,
@@ -34,6 +28,12 @@
           "snow_cm": 0.0,
           "max_snow_depth_cm": 1.0,
           "min_temp_c": -4.0
+        },
+        {
+          "date": "2027-01-05",
+          "snow_cm": 0.0,
+          "max_snow_depth_cm": 1.0,
+          "min_temp_c": -6.5
         }
       ]
     },
@@ -41,12 +41,6 @@
       "name": "莫干山",
       "model_elevation_m": 700.0,
       "days": [
-        {
-          "date": "2026-12-31",
-          "snow_cm": 0.0,
-          "max_snow_depth_cm": 0.0,
-          "min_temp_c": -0.5
-        },
         {
           "date": "2027-01-01",
           "snow_cm": 0.0,
@@ -70,6 +64,12 @@
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
           "min_temp_c": -1.1
+        },
+        {
+          "date": "2027-01-05",
+          "snow_cm": 0.0,
+          "max_snow_depth_cm": 0.0,
+          "min_temp_c": -3.7
         }
       ]
     },
@@ -77,12 +77,6 @@
       "name": "长白山·天池",
       "model_elevation_m": 2189.0,
       "days": [
-        {
-          "date": "2026-12-31",
-          "snow_cm": 1.5,
-          "max_snow_depth_cm": 85.0,
-          "min_temp_c": -32.3
-        },
         {
           "date": "2027-01-01",
           "snow_cm": 0.7,
@@ -106,6 +100,12 @@
           "snow_cm": 0.5,
           "max_snow_depth_cm": 83.0,
           "min_temp_c": -28.4
+        },
+        {
+          "date": "2027-01-05",
+          "snow_cm": 0.0,
+          "max_snow_depth_cm": 83.0,
+          "min_temp_c": -28.8
         }
       ]
     },
@@ -113,12 +113,6 @@
       "name": "黄山·光明顶",
       "model_elevation_m": 1860.0,
       "days": [
-        {
-          "date": "2026-12-31",
-          "snow_cm": 0.2,
-          "max_snow_depth_cm": 0.0,
-          "min_temp_c": -7.2
-        },
         {
           "date": "2027-01-01",
           "snow_cm": 0.4,
@@ -142,6 +136,12 @@
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
           "min_temp_c": -7.8
+        },
+        {
+          "date": "2027-01-05",
+          "snow_cm": 0.0,
+          "max_snow_depth_cm": 0.0,
+          "min_temp_c": -9.1
         }
       ]
     },
@@ -149,12 +149,6 @@
       "name": "庐山·牯岭",
       "model_elevation_m": 1164.0,
       "days": [
-        {
-          "date": "2026-12-31",
-          "snow_cm": 0.0,
-          "max_snow_depth_cm": 0.0,
-          "min_temp_c": -2.5
-        },
         {
           "date": "2027-01-01",
           "snow_cm": 0.0,
@@ -178,6 +172,12 @@
           "snow_cm": 0.0,
           "max_snow_depth_cm": 0.0,
           "min_temp_c": -3.8
+        },
+        {
+          "date": "2027-01-05",
+          "snow_cm": 0.0,
+          "max_snow_depth_cm": 0.0,
+          "min_temp_c": -3.4
         }
       ]
     }
